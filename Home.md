@@ -114,8 +114,8 @@ Table 2:
    
 
       Tabe 7:
-   
-     
+      
+     ![problem 3](https://user-images.githubusercontent.com/42692629/46334110-72bd1100-c640-11e8-91d8-9f3f784439b4.PNG)
 
 
      
