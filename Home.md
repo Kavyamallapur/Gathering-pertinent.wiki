@@ -87,7 +87,8 @@ Table 2:
       Table 5:
 
 
-    ![problem 1 1](https://user-images.githubusercontent.com/42692629/46333561-6b950380-c63e-11e8-935c-04df90de413a.PNG)
+    ![problem 1 1](https://user-images.githubusercontent.com/42692629/46334695-adc04400-c642-11e8-9a43-c2c0ed9eb6f2.PNG)
+
 
    
     
