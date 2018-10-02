@@ -89,7 +89,7 @@ Table 2:
 
 
 
-  1.2 Identify the constraints
+     1.2 Identify the constraints
       
      1.The device should be at most 4kg
      2.The size should not exclude a size of 30*20sq.cm
@@ -111,7 +111,10 @@ Table 2:
    
       Tabe 7:
       
-     ![problem 3](https://user-images.githubusercontent.com/42692629/46334110-72bd1100-c640-11e8-91d8-9f3f784439b4.PNG)
+  ![1 3](https://user-images.githubusercontent.com/42692629/46335198-54f1ab00-c644-11e8-99e1-0848ae9f519d.PNG)
+
+
+
 
      
 
