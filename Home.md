@@ -101,7 +101,8 @@ Table 2:
 
       Table 6:
 
-   
+   ![prblm 2](https://user-images.githubusercontent.com/42692629/46333961-f75b5f80-c63f-11e8-9a93-caebadf1e26c.PNG)
+
       
       1.3 Establish functions
    
