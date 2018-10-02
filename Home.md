@@ -80,20 +80,16 @@ Table 2:
      2.Movable
      3.Angle controller.
 
-    
-      Based on the information gathered through interaction with client, initial survey and completing phase 1.1
-      the problem definition is formulated as follows  
+     Based on the information gathered through interaction with client, initial survey and completing phase 1.1
+     the problem definition is formulated as follows  
 
       Table 5:
+ 
+ ![1 1](https://user-images.githubusercontent.com/42692629/46334935-8453e800-c643-11e8-8e7c-ae3f56e93c7a.PNG)
 
 
-    ![problem 1 1](https://user-images.githubusercontent.com/42692629/46334695-adc04400-c642-11e8-9a43-c2c0ed9eb6f2.PNG)
 
-
-   
-    
-
-      1.2 Identify the constraints
+  1.2 Identify the constraints
       
      1.The device should be at most 4kg
      2.The size should not exclude a size of 30*20sq.cm
@@ -113,10 +109,8 @@ Table 2:
       4. The device should be all terrain movabl.
       5. The device should give out an alert message.
    
-
       Tabe 7:
       
-     
      ![problem 3](https://user-images.githubusercontent.com/42692629/46334110-72bd1100-c640-11e8-91d8-9f3f784439b4.PNG)
 
      
