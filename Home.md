@@ -85,6 +85,10 @@ Table 2:
       the problem definition is formulated as follows  
 
       Table 5:
+
+
+    ![problem 1 1](https://user-images.githubusercontent.com/42692629/46333561-6b950380-c63e-11e8-935c-04df90de413a.PNG)
+
    
     
 
