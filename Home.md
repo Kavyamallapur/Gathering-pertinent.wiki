@@ -74,58 +74,46 @@ Table 2:
    |Movability|1|0|*****|
 
 
-    Rank the objectives in order of decreasing value of importance and list is
-  
-    1.Automation
-    2.Movable
-    3.Angle controller.
+     Rank the objectives in order of decreasing value of importance and list is
+   
+     1.Automation
+     2.Movable
+     3.Angle controller.
 
     
-     Based on the information gathered through interaction with client, initial survey and completing phase 1.1
-     the problem definition is formulated as follows
-  
+      Based on the information gathered through interaction with client, initial survey and completing phase 1.1
+      the problem definition is formulated as follows  
 
-     Table 5:
+      Table 5:
    
-     Problem definition version 1.1
-     
-     To design a device or a movable system operates on its own once it is started, has an angle controller.
+    
 
-
-     1.2 Identify the constraints
-     
+      1.2 Identify the constraints
+      
      1.The device should be at most 4kg
      2.The size should not exclude a size of 30*20sq.cm
      3.The cost should not exclude an amount of Rs.4000
 
 
-     Table 6:
+      Table 6:
 
-  
-     Problem definition version 1.2
    
-     To design an automatic, movable device with an angle controller which does not weigh more than 4 kg,with dimensions 
-     30*20sq.cm and having an affordable cost of Rs.4000.
+      
+      1.3 Establish functions
+   
+      1. The device should lauch 4 missile simutlaneously to a distance of 6 feet.
+      2. The time interval between consecutive shoots must be 2-3 seconds.
+      3. The device should work on its own once the command is given.
+      4. The device should be all terrain movabl.
+      5. The device should give out an alert message.
+   
+
+      Tabe 7:
+   
+     
 
 
-     1.3 Establish functions
-  
-     1. The device should lauch 4 missile simutlaneously to a distance of 6 feet.
-     2. The time interval between consecutive shoots must be 2-3 seconds.
-     3. The device should work on its own once the command is given.
-     4. The device should be all terrain movabl.
-     5. The device should give out an alert message.
-  
-
-     Tabe 7:
-  
-     Problem definition version 1.3
-
-
-     To design an a device or system,which is automatic with all terrain movable device,with an angle controller which 
-     gives an alert message before lauching 4 missiles simultaneously to a distance of 6 feet,with time interval of 2-3 
-     seconds between consecutive shoots,which weighs not more than 4kg,having dimension 30*20sq.cm in an affordavle cost 
-     of Rs.4000
+     
 
 
    
@@ -135,6 +123,6 @@ Table 2:
 
 
 
-   
+  
    
   
