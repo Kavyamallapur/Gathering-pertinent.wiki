@@ -4,9 +4,10 @@ Welcome to the Gathering-pertinent
 1.Designers:
      
       * Ulfath Jahan
-      * kavyamallapur
+      * Kavya mallapur
       * YallapaUppar
       * Hruturaj
+
 2.Clients:
       
       * Manikanta sir
@@ -85,6 +86,7 @@ Table 2:
 
       Table 5:
  
+
  ![1 1](https://user-images.githubusercontent.com/42692629/46334935-8453e800-c643-11e8-8e7c-ae3f56e93c7a.PNG)
 
 
@@ -98,7 +100,7 @@ Table 2:
 
       Table 6:
 
-   ![prblm 2](https://user-images.githubusercontent.com/42692629/46333961-f75b5f80-c63f-11e8-9a93-caebadf1e26c.PNG)
+ ![prblm 2](https://user-images.githubusercontent.com/42692629/46333961-f75b5f80-c63f-11e8-9a93-caebadf1e26c.PNG)
 
       
       1.3 Establish functions
